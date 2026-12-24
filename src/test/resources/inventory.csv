@@ -1,0 +1,23 @@
+# Cosmetics Warehouse Inventory Test Data
+# Format: Category, ID, Name, Brand Name, Brand Country, Price, Quantity, [Category Specific Fields...]
+# Skincare: SkinType, VolumeMl, SPF
+# Makeup: ApplicationArea, Shade, Waterproof
+# Fragrance: FragranceType, ScentFamily, VolumeMl
+# Haircare: HairType, VolumeMl, SulfateFree
+Category,ID,Name,Brand,Country,Price,Quantity,Specific1,Specific2,Specific3
+
+SKINCARE,SK-001,Hydrating Facial Cleanser,CeraVe,USA,14.99,45,DRY,473,0
+SKINCARE,SK-002,Anthelios Mineral Sunscreen,La Roche-Posay,France,24.50,30,SENSITIVE,50,50
+SKINCARE,SK-003,Niacinamide 10% + Zinc 1%,The Ordinary,Canada,6.50,80,OILY,30,0
+
+MAKEUP,MK-001,Retro Matte Lipstick,M.A.C,Canada,23.00,60,LIPS,Ruby Woo,true
+MAKEUP,MK-002,Lash Sensational Mascara,Maybelline,USA,11.99,100,EYES,Very Black,true
+MAKEUP,MK-003,Double Wear Foundation,Estee Lauder,USA,49.00,25,FACE,Dawn 2W1,true
+
+FRAGRANCE,FR-001,Sauvage Eau de Parfum,Dior,France,145.00,15,EAU_DE_PARFUM,Woody Aromatic,100
+FRAGRANCE,FR-002,Bleu de Chanel,Chanel,France,130.00,12,PARFUM,Woody Aromatic,100
+FRAGRANCE,FR-003,Aqua Allegoria Mandarine Basilic,Guerlain,France,95.00,20,EAU_DE_TOILETTE,Citrus,75
+
+HAIRCARE,HC-001,No. 4 Bond Maintenance Shampoo,Olaplex,USA,30.00,35,DAMAGED,250,true
+HAIRCARE,HC-002,Moroccanoil Treatment Original,Moroccanoil,Israel,48.00,18,ALL,100,false
+HAIRCARE,HC-003,Curl Manifesto Bain Hydratation,Kerastase,France,38.00,22,CURLY,250,true

@@ -1,0 +1,5 @@
+ID;Name;Brand;Country;Price;Quantity;HairType;VolumeMl;SulfateFree
+HC-001;No. 4 Bond Maintenance Shampoo;Olaplex;USA;30.00;35;DAMAGED;250;true
+HC-002;Moroccanoil Treatment Original;Moroccanoil;Israel;48.00;18;ALL;100;false
+HC-003;Curl Manifesto Bain Hydratation;Kerastase;France;38.00;22;CURLY;250;true
+
