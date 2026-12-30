@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fleur · Cosmetics warehouse</title>
+    <link rel="stylesheet" href="/catalog.css" />
+    <script defer src="/catalog.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <a href="/"><span>✳</span> Fleur</a> <span>Cosmetics warehouse</span>
+      </div>
+    </header>
+    <main class="wrap">
+      <section>
+        <h1>Inventory</h1>
+        <div class="figures">
+          <div>Products<b id="total"></b></div>
+          <div>Units on hand<b id="units"></b></div>
+          <div>Stock value<b id="value"></b></div>
+        </div>
+      </section>
+      <form role="search">
+        <label
+          ><svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <circle cx="10" cy="10" r="7" />
+            <path d="m15 15 6 6" /></svg
+          ><input
+            type="search"
+            aria-label="Search inventory"
+            placeholder="Search name, SKU, brand or attribute"
+        /></label>
+        <select id="stock" aria-label="Stock status">
+          <option value="all">All stock levels</option>
+          <option value="low">Low stock (1–19)</option>
+          <option value="out">Out of stock</option>
+          <option value="in">In stock</option>
+        </select>
+        <select id="order" aria-label="Sort by">
+          <option value="default">Catalog order</option>
+          <option value="name">Name A–Z</option>
+          <option value="price">Price ↑</option>
+          <option value="high">Price ↓</option>
+          <option value="stock">Fewest units</option>
+        </select>
+      </form>
+      <div class="bar">
+        <div id="categories" role="group" aria-label="Product category"></div>
+        <output aria-live="polite"></output>
+      </div>
+      <div id="grid"><!--products--></div>
+      <div id="empty" hidden>
+        <h2>No products found</h2>
+        <button id="reset">Clear filters</button>
+      </div>
+    </main>
+    <dialog aria-labelledby="title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <div id="picture"></div>
+      <div id="details">
+        <small></small>
+        <h2 id="title"></h2>
+        <p></p>
+        <dl></dl>
+      </div>
+    </dialog>
+  </body>
+</html>

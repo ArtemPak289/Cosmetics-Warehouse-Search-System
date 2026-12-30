@@ -1,9 +1,22 @@
 # Cosmetics Warehouse Search System
 
-A layered console application in Java 21 for browsing, sorting, searching, and analyzing a cosmetics warehouse inventory stored in CSV/text files.
+A layered browser and console application in Java 21 for browsing, sorting, searching, and analyzing a cosmetics warehouse inventory stored in CSV/text files.
 
 **Author:** Artyom Pak
 **Version:** 1.0.0
+
+## Browser catalog
+
+With Java 21 and Maven, run these commands from the repository root.
+
+```sh
+mvn package
+java -cp target/cosmetics-warehouse-search-system-1.0.0.jar com.cosmetics.warehouse.startup.WarehouseWeb
+```
+
+Open http://127.0.0.1:4090/ to search by SKU, product name, brand or attributes, filter by stock and category, and inspect individual products. Low stock means 1–19 units. The summary covers the whole warehouse. The illustrations indicate categories. The server binds to loopback and reads a snapshot on startup. Restart it after changing a file.
+
+You can append a port and a unified CSV path, for example `4091 src/main/resources/inventory.csv`. The executable JAR still launches the console.
 
 ## Overview
 
