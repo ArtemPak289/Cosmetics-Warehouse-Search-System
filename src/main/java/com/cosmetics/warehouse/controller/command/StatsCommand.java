@@ -1,6 +1,7 @@
 package com.cosmetics.warehouse.controller.command;
 
 import com.cosmetics.warehouse.service.CosmeticService;
+import com.cosmetics.warehouse.model.CosmeticProduct;
 import com.cosmetics.warehouse.service.ServiceException;
 import com.cosmetics.warehouse.service.ServiceFactory;
 
@@ -20,9 +21,10 @@ public final class StatsCommand implements Command {
     public String execute(String request) {
         CosmeticService service = ServiceFactory.getInstance().getCosmeticService();
         try {
-            int distinctProducts = service.findAll().size();
-            int totalUnits = service.calculateTotalStockQuantity();
-            double totalValue = service.calculateTotalInventoryValue();
+            var products = service.findAll();
+            int distinctProducts = products.size();
+            long totalUnits = products.stream().mapToLong(CosmeticProduct::getQuantity).sum();
+            double totalValue = products.stream().mapToDouble(CosmeticProduct::getTotalCost).sum();
 
             String productsLine = "Distinct Products: " + distinctProducts;
             String unitsLine = "Total Units in Stock: " + totalUnits;
